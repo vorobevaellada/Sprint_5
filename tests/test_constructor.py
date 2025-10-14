@@ -41,7 +41,7 @@ class TestConstructor:
 
         # Проверяем, что появился заголовок "Соусы"
         sauces_header = self.wait.until(
-            EC.visibility_of_element_located(Locators.BUNS_SECTION_HEADER)
+            EC.visibility_of_element_located(Locators.SAUCES_SECTION_HEADER)
         )
         assert sauces_header.is_displayed(), "Заголовок 'Соусы' не отображается!"
 
